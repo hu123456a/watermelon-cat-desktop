@@ -1,0 +1,7 @@
+Render callbacks: 2900
+Mean refresh: 59.84 fps
+P95 callback interval: 19.50 ms
+Update and draw median: 1.36 ms
+Update and draw P95: 1.74 ms
+Peak update and draw: 4.88 ms
+Busy bitmap submissions skipped: 0

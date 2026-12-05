@@ -1,0 +1,154 @@
+[
+  {
+    "file": "01_core/01_character.png",
+    "notes": "基础角色四姿态，按行读取；第1帧正面，第2帧左侧，第3帧右侧，第4帧怒视",
+    "columns": 2,
+    "rows": 2,
+    "size": [
+      1254,
+      1254
+    ],
+    "draft_frames": "04_core_frames/01_character"
+  },
+  {
+    "file": "01_core/02_walk_turn.png",
+    "notes": "前4帧侧身步态，后4帧转身至正面",
+    "columns": 4,
+    "rows": 2,
+    "size": [
+      1774,
+      887
+    ],
+    "draft_frames": "04_core_frames/02_walk_turn"
+  },
+  {
+    "file": "01_core/03_idle_blink.png",
+    "notes": "待机、眨眼、歪头；不是所有帧都需循环",
+    "columns": 4,
+    "rows": 2,
+    "size": [
+      1774,
+      887
+    ],
+    "draft_frames": "04_core_frames/03_idle_blink"
+  },
+  {
+    "file": "01_core/04_typing_anger.png",
+    "notes": "前4帧普通打字，后4帧逐渐暴躁",
+    "columns": 4,
+    "rows": 2,
+    "size": [
+      1774,
+      887
+    ],
+    "draft_frames": "04_core_frames/04_typing_anger"
+  },
+  {
+    "file": "01_core/05_head_tap_anger.png",
+    "notes": "敲头、惊讶、闭眼、握拳、跺脚、生气",
+    "columns": 4,
+    "rows": 2,
+    "size": [
+      1774,
+      887
+    ],
+    "draft_frames": "04_core_frames/05_head_tap_anger"
+  },
+  {
+    "file": "01_core/06_sleep.png",
+    "notes": "困倦、哈欠、趴下、流口水",
+    "columns": 4,
+    "rows": 2,
+    "size": [
+      1774,
+      887
+    ],
+    "draft_frames": "04_core_frames/06_sleep"
+  },
+  {
+    "file": "02_extensions/07_sleep_wake.png",
+    "notes": "1–8困倦趴下，9–12睡眠气泡，13–16惊醒站起",
+    "columns": 4,
+    "rows": 4,
+    "size": [
+      1261,
+      1247
+    ]
+  },
+  {
+    "file": "02_extensions/08_look_directions.png",
+    "notes": "不同视线与头部方向；按鼠标方向选择，不应按整张图顺序循环",
+    "columns": 4,
+    "rows": 4,
+    "size": [
+      1263,
+      1246
+    ]
+  },
+  {
+    "file": "02_extensions/09_walk_left.png",
+    "notes": "左走16姿态；有边缘残留，使用前检查",
+    "columns": 8,
+    "rows": 2,
+    "size": [
+      2172,
+      724
+    ]
+  },
+  {
+    "file": "02_extensions/10_walk_right.png",
+    "notes": "右走16姿态；有边缘残留，使用前检查",
+    "columns": 8,
+    "rows": 2,
+    "size": [
+      2172,
+      724
+    ]
+  },
+  {
+    "file": "03_reference/11_rig_parts.png",
+    "notes": "眼球、眼皮、脸、帽、手脚等分层参考；尚未独立切出或绑定",
+    "columns": null,
+    "rows": null,
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "03_reference/12_extra_actions.png",
+    "notes": "旋转、开心、睡醒、拖拽、伸展、跺脚参考；非规则单网格",
+    "columns": null,
+    "rows": null,
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "03_reference/13_typing_detail.png",
+    "notes": "打字细化参考；有浅色背景，非直接可用透明图",
+    "columns": 8,
+    "rows": 2,
+    "size": [
+      2172,
+      724
+    ]
+  },
+  {
+    "file": "03_reference/14_original_character.png",
+    "notes": "用户原始角色参考",
+    "columns": null,
+    "rows": null,
+    "size": [
+      302,
+      300
+    ]
+  },
+  {
+    "file": "03_reference/15_original_video.mp4",
+    "notes": "用户原始生气动作视频",
+    "columns": null,
+    "rows": null
+  }
+]
